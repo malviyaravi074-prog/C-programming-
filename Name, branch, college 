@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main()
+{
+    printf("Name: Ravi Kumar Malviya\n");
+    printf("Branch: ECE\n");
+    printf("College: CDLSIET");
+    return 0;
+}
